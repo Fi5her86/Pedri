@@ -1,0 +1,336 @@
+/* Custom CSS for Pedri Landing Page */
+/* FC Barcelona Theme Colors */
+:root {
+    --barca-blue: #004D98;
+    --barca-red: #A50044;
+    --barca-yellow: #FFED00;
+    --barca-dark-blue: #002B5C;
+    --text-primary: #1a1a1a;
+    --text-secondary: #666;
+}
+
+/* Arabic Font Settings */
+body {
+    font-family: 'Tajawal', 'Cairo', sans-serif;
+    line-height: 1.8;
+    scroll-behavior: smooth;
+}
+
+.font-cairo {
+    font-family: 'Cairo', sans-serif;
+}
+
+.font-tajawal {
+    font-family: 'Tajawal', sans-serif;
+}
+
+/* Custom Tailwind Config */
+<script>
+tailwind.config = {
+    theme: {
+        extend: {
+            colors: {
+                'barca-blue': '#004D98',
+                'barca-red': '#A50044',
+                'barca-yellow': '#FFED00',
+                'barca-dark-blue': '#002B5C',
+            }
+        }
+    }
+}
+</script>
+
+/* Hero Section Background */
+.hero-section {
+    background: linear-gradient(135deg, var(--barca-blue) 0%, var(--barca-red) 100%);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Animations */
+@keyframes fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in {
+    animation: fade-in 1s ease-out;
+}
+
+/* Stat Cards Animation */
+.stat-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Achievement Cards */
+.achievement-card {
+    transition: all 0.3s ease;
+    border-top: 4px solid transparent;
+}
+
+.achievement-card:hover {
+    border-top-color: var(--barca-yellow);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Gallery Items */
+.gallery-item {
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+}
+
+/* Skill Progress Bars */
+.skill-progress {
+    transition: width 2s ease-out;
+}
+
+/* Navigation Styles */
+nav {
+    backdrop-filter: blur(10px);
+    background: linear-gradient(90deg, rgba(0, 77, 152, 0.95) 0%, rgba(165, 0, 68, 0.95) 100%);
+}
+
+/* Mobile Menu Animation */
+#mobileMenu {
+    transition: max-height 0.3s ease-out;
+    max-height: 0;
+    overflow: hidden;
+}
+
+#mobileMenu.show {
+    max-height: 500px;
+}
+
+/* Smooth Scroll Behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Counter Animation */
+.counter {
+    transition: all 0.5s ease;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, var(--barca-blue) 0%, var(--barca-red) 100%);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, var(--barca-dark-blue) 0%, var(--barca-red) 100%);
+}
+
+/* Responsive Design - Mobile First */
+/* Mobile Styles (default) */
+.container {
+    width: 100%;
+    padding-right: 1rem;
+    padding-left: 1rem;
+}
+
+/* Tablet Styles */
+@media (min-width: 768px) {
+    .container {
+        max-width: 768px;
+        margin: 0 auto;
+    }
+    
+    .hero-section h1 {
+        font-size: 5rem;
+    }
+}
+
+/* Desktop Styles */
+@media (min-width: 1024px) {
+    .container {
+        max-width: 1024px;
+    }
+}
+
+/* Large Desktop Styles */
+@media (min-width: 1280px) {
+    .container {
+        max-width: 1280px;
+    }
+}
+
+/* Text Shadow for Better Readability */
+.text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Loading Animation */
+.loading {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    border: 3px solid rgba(255, 237, 0, 0.3);
+    border-radius: 50%;
+    border-top-color: var(--barca-yellow);
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Hover Effects for Links */
+a {
+    transition: all 0.3s ease;
+}
+
+/* Card Shadows */
+.shadow-card {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.shadow-card-hover:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15), 0 5px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Gradient Text */
+.gradient-text {
+    background: linear-gradient(90deg, var(--barca-blue) 0%, var(--barca-red) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Mobile Optimizations */
+@media (max-width: 640px) {
+    /* Smaller font sizes for mobile */
+    h1 {
+        font-size: 2.5rem !important;
+    }
+    
+    h2 {
+        font-size: 1.75rem !important;
+    }
+    
+    h3 {
+        font-size: 1.25rem !important;
+    }
+    
+    /* Adjust padding for mobile */
+    section {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+    
+    /* Mobile navigation styles */
+    nav ul li {
+        padding: 0.5rem 0;
+    }
+    
+    /* Stat cards mobile layout */
+    .stat-card {
+        padding: 1rem;
+    }
+    
+
+}
+
+/* Touch-friendly buttons */
+button, a {
+    min-height: 44px;
+    min-width: 44px;
+}
+
+/* Prevent horizontal scroll on mobile */
+body {
+    overflow-x: hidden;
+}
+
+/* Performance optimizations */
+img {
+    loading: lazy;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Accessibility improvements */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+
+/* Focus styles for keyboard navigation */
+a:focus,
+button:focus {
+    outline: 2px solid var(--barca-yellow);
+    outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+    nav, footer {
+        display: none;
+    }
+    
+    body {
+        font-size: 12pt;
+        color: black;
+        background: white;
+    }
+}
+
+/* RTL Support for Arabic */
+[dir="rtl"] {
+    text-align: right;
+}
+
+[dir="rtl"] .space-x-reverse > :not([hidden]) ~ :not([hidden]) {
+    margin-right: 0;
+    margin-left: 1.5rem;
+}
+
+/* Dark mode support (optional) */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --text-primary: #f0f0f0;
+        --text-secondary: #b0b0b0;
+    }
+}
+
+/* Smooth transitions for all interactive elements */
+* {
+    transition-property: background-color, border-color, color, fill, stroke, opacity, box-shadow, transform;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+}

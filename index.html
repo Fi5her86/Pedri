@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بيدري - نجم وسط برشلونة | Pedri</title>
+    <meta name="description" content="الصفحة الرسمية للاعب خط الوسط الإسباني بيدري، نجم نادي برشلونة والمنتخب الإسباني">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts - Arabic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-gradient-to-r from-blue-900 to-red-900 shadow-lg">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-white font-bold text-xl">
+                    <i class="fas fa-futbol ml-2"></i>
+                    FC BARCELONA
+                </div>
+                <button id="menuToggle" class="text-white md:hidden">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+                <ul id="navMenu" class="hidden md:flex space-x-reverse space-x-6 text-white">
+                    <li><a href="#home" class="hover:text-yellow-400 transition">الرئيسية</a></li>
+                    <li><a href="#about" class="hover:text-yellow-400 transition">نبذة عنه</a></li>
+                    <li><a href="#stats" class="hover:text-yellow-400 transition">الإحصائيات</a></li>
+                    <li><a href="#achievements" class="hover:text-yellow-400 transition">الإنجازات</a></li>
+
+                </ul>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden pb-4">
+                <ul class="text-white space-y-2">
+                    <li><a href="#home" class="block py-2 hover:text-yellow-400">الرئيسية</a></li>
+                    <li><a href="#about" class="block py-2 hover:text-yellow-400">نبذة عنه</a></li>
+                    <li><a href="#stats" class="block py-2 hover:text-yellow-400">الإحصائيات</a></li>
+                    <li><a href="#achievements" class="block py-2 hover:text-yellow-400">الإنجازات</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section relative min-h-screen flex items-center justify-center pt-20">
+        <div class="absolute inset-0 bg-gradient-to-b from-blue-900/90 to-red-900/90"></div>
+        <div class="container mx-auto px-4 relative z-10 text-center text-white">
+            <div class="animate-fade-in">
+                <h1 class="text-5xl md:text-7xl font-bold mb-4 font-cairo">
+                    بيدري
+                </h1>
+                <h2 class="text-2xl md:text-3xl mb-2 font-tajawal">
+                    بيدرو غونزاليس لوبيز
+                </h2>
+                <div class="flex justify-center items-center space-x-reverse space-x-4 mb-6">
+                    <span class="text-6xl md:text-8xl font-bold text-yellow-400">8</span>
+                    <div class="text-right">
+                        <p class="text-xl">رقم القميص</p>
+                        <p class="text-lg opacity-80">خط الوسط</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto mt-8">
+                    <div class="stat-card bg-white/10 backdrop-blur-sm rounded-lg p-4">
+                        <i class="fas fa-calendar text-3xl text-yellow-400 mb-2"></i>
+                        <p class="text-sm opacity-80">تاريخ الميلاد</p>
+                        <p class="font-bold">25 نوفمبر 2002</p>
+                    </div>
+                    <div class="stat-card bg-white/10 backdrop-blur-sm rounded-lg p-4">
+                        <i class="fas fa-flag text-3xl text-yellow-400 mb-2"></i>
+                        <p class="text-sm opacity-80">الجنسية</p>
+                        <p class="font-bold">إسباني</p>
+                    </div>
+                    <div class="stat-card bg-white/10 backdrop-blur-sm rounded-lg p-4">
+                        <i class="fas fa-ruler-vertical text-3xl text-yellow-400 mb-2"></i>
+                        <p class="text-sm opacity-80">الطول</p>
+                        <p class="font-bold">174 سم</p>
+                    </div>
+                    <div class="stat-card bg-white/10 backdrop-blur-sm rounded-lg p-4">
+                        <i class="fas fa-trophy text-3xl text-yellow-400 mb-2"></i>
+                        <p class="text-sm opacity-80">الكوبا الذهبية</p>
+                        <p class="font-bold">2021</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8">
+                <a href="#about" class="inline-block bg-yellow-400 text-blue-900 font-bold py-3 px-8 rounded-full hover:bg-yellow-300 transition transform hover:scale-105">
+                    اكتشف المزيد
+                    <i class="fas fa-arrow-down mr-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-blue-900">نبذة عن بيدري</h2>
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div class="order-2 md:order-1">
+                    <div class="bg-white rounded-lg shadow-xl p-6">
+                        <h3 class="text-2xl font-bold mb-4 text-red-900">المايسترو الإسباني</h3>
+                        <p class="text-gray-700 leading-relaxed mb-4 text-lg">
+                            بيدرو غونزاليس لوبيز، المعروف عالمياً باسم "بيدري"، هو لاعب كرة قدم إسباني محترف، وُلد في 25 نوفمبر 2002. يلعب في مركز خط الوسط لنادي برشلونة في الدوري الإسباني والمنتخب الإسباني.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed mb-4 text-lg">
+                            يُعد بيدري واحداً من أفضل لاعبي خط الوسط في العالم، حيث يتميز بأسلوب لعب أنيق وصناعة اللعب الدقيق، والذكاء التكتيكي الاستثنائي. مُنح جائزة "الكوبا الذهبية" في عام 2021 كأفضل لاعب شاب.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed text-lg">
+                            يُصنف بيدري كواحد من أهم الأعمدة الأساسية في تشكيلة برشلونة والمنتخب الإسباني، ويُعتبر من الركائز المحورية في خط الوسط بفضل رؤيته الصاروخية وقدرته على التحكم في إيقاع المباراة.
+                        </p>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-gradient-to-r from-blue-900 to-red-900 rounded-lg transform rotate-3"></div>
+                        <div class="relative bg-white rounded-lg shadow-xl p-8">
+                            <div class="text-center">
+                                <div class="w-32 h-32 mx-auto bg-gradient-to-r from-blue-900 to-red-900 rounded-full flex items-center justify-center mb-4">
+                                    <span class="text-white text-5xl font-bold">8</span>
+                                </div>
+                                <h4 class="text-xl font-bold mb-2">معلومات شخصية</h4>
+                                <ul class="text-right space-y-2 text-gray-700">
+                                    <li><i class="fas fa-user text-blue-900 ml-2"></i>الاسم الكامل: بيدرو غونزاليس لوبيز</li>
+                                    <li><i class="fas fa-birthday-cake text-blue-900 ml-2"></i>العمر: 21 سنة</li>
+                                    <li><i class="fas fa-map-marker-alt text-blue-900 ml-2"></i>مكان الولادة: تيغيسي، إسبانيا</li>
+                                    <li><i class="fas fa-shield-alt text-blue-900 ml-2"></i>النادي: برشلونة</li>
+                                    <li><i class="fas fa-flag text-blue-900 ml-2"></i>المنتخب: إسبانيا</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="py-20 bg-gradient-to-r from-blue-900 to-red-900 text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">الإحصائيات</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+                <div class="stat-box text-center">
+                    <div class="text-5xl font-bold text-yellow-400 mb-2 counter" data-target="150">0</div>
+                    <p class="text-lg">مباراة</p>
+                    <p class="text-sm opacity-80">مع برشلونة</p>
+                </div>
+                <div class="stat-box text-center">
+                    <div class="text-5xl font-bold text-yellow-400 mb-2 counter" data-target="20">0</div>
+                    <p class="text-lg">هدف</p>
+                    <p class="text-sm opacity-80">في جميع البطولات</p>
+                </div>
+                <div class="stat-box text-center">
+                    <div class="text-5xl font-bold text-yellow-400 mb-2 counter" data-target="35">0</div>
+                    <p class="text-lg">صناعة هدف</p>
+                    <p class="text-sm opacity-80">تمريرات حاسمة</p>
+                </div>
+                <div class="stat-box text-center">
+                    <div class="text-5xl font-bold text-yellow-400 mb-2 counter" data-target="30">0</div>
+                    <p class="text-lg">مباراة دولية</p>
+                    <p class="text-sm opacity-80">مع إسبانيا</p>
+                </div>
+            </div>
+            
+            <!-- Skills Chart -->
+            <div class="mt-16 max-w-4xl mx-auto">
+                <h3 class="text-2xl font-bold text-center mb-8">المهارات الفنية</h3>
+                <div class="space-y-4">
+                    <div class="skill-bar">
+                        <div class="flex justify-between mb-2">
+                            <span>التمرير</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="bg-white/20 rounded-full h-4">
+                            <div class="bg-yellow-400 h-4 rounded-full skill-progress" style="width: 0%" data-width="95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="flex justify-between mb-2">
+                            <span>الرؤية</span>
+                            <span>93%</span>
+                        </div>
+                        <div class="bg-white/20 rounded-full h-4">
+                            <div class="bg-yellow-400 h-4 rounded-full skill-progress" style="width: 0%" data-width="93%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="flex justify-between mb-2">
+                            <span>التحكم بالكرة</span>
+                            <span>91%</span>
+                        </div>
+                        <div class="bg-white/20 rounded-full h-4">
+                            <div class="bg-yellow-400 h-4 rounded-full skill-progress" style="width: 0%" data-width="91%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="flex justify-between mb-2">
+                            <span>المراوغة</span>
+                            <span>88%</span>
+                        </div>
+                        <div class="bg-white/20 rounded-full h-4">
+                            <div class="bg-yellow-400 h-4 rounded-full skill-progress" style="width: 0%" data-width="88%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="flex justify-between mb-2">
+                            <span>التسديد</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="bg-white/20 rounded-full h-4">
+                            <div class="bg-yellow-400 h-4 rounded-full skill-progress" style="width: 0%" data-width="75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-blue-900">الإنجازات</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                <div class="achievement-card bg-white rounded-lg shadow-lg p-6 transform hover:scale-105 transition">
+                    <div class="text-center">
+                        <i class="fas fa-trophy text-5xl text-yellow-500 mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">الدوري الإسباني</h3>
+                        <p class="text-gray-600">2022-2023</p>
+                        <p class="text-sm text-gray-500 mt-2">مع نادي برشلونة</p>
+                    </div>
+                </div>
+                <div class="achievement-card bg-white rounded-lg shadow-lg p-6 transform hover:scale-105 transition">
+                    <div class="text-center">
+                        <i class="fas fa-medal text-5xl text-yellow-500 mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">جائزة الكوبا الذهبية</h3>
+                        <p class="text-gray-600">2021</p>
+                        <p class="text-sm text-gray-500 mt-2">أفضل لاعب شاب</p>
+                    </div>
+                </div>
+                <div class="achievement-card bg-white rounded-lg shadow-lg p-6 transform hover:scale-105 transition">
+                    <div class="text-center">
+                        <i class="fas fa-star text-5xl text-yellow-500 mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">دوري الأمم الأوروبية</h3>
+                        <p class="text-gray-600">2023</p>
+                        <p class="text-sm text-gray-500 mt-2">مع المنتخب الإسباني</p>
+                    </div>
+                </div>
+                <div class="achievement-card bg-white rounded-lg shadow-lg p-6 transform hover:scale-105 transition">
+                    <div class="text-center">
+                        <i class="fas fa-award text-5xl text-yellow-500 mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">كأس السوبر الإسباني</h3>
+                        <p class="text-gray-600">2023</p>
+                        <p class="text-sm text-gray-500 mt-2">مع نادي برشلونة</p>
+                    </div>
+                </div>
+                <div class="achievement-card bg-white rounded-lg shadow-lg p-6 transform hover:scale-105 transition">
+                    <div class="text-center">
+                        <i class="fas fa-futbol text-5xl text-yellow-500 mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">نصف نهائي يورو</h3>
+                        <p class="text-gray-600">2020</p>
+                        <p class="text-sm text-gray-500 mt-2">مع المنتخب الإسباني</p>
+                    </div>
+                </div>
+                <div class="achievement-card bg-white rounded-lg shadow-lg p-6 transform hover:scale-105 transition">
+                    <div class="text-center">
+                        <i class="fas fa-certificate text-5xl text-yellow-500 mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">أفضل لاعب شاب</h3>
+                        <p class="text-gray-600">يورو 2020</p>
+                        <p class="text-sm text-gray-500 mt-2">الاتحاد الأوروبي</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Quote Section -->
+    <section class="py-20 bg-gradient-to-r from-blue-900 to-red-900 text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <i class="fas fa-quote-right text-5xl text-yellow-400 mb-6"></i>
+                <blockquote class="text-2xl md:text-3xl font-light italic mb-6">
+                    "بيدري لاعب استثنائي، يمتلك رؤية مذهلة وقدرة على قراءة اللعب بشكل لا يصدق. إنه مستقبل كرة القدم الإسبانية."
+                </blockquote>
+                <p class="text-lg">- تشافي هيرنانديز، مدرب برشلونة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">
+                        <i class="fas fa-futbol ml-2"></i>
+                        بيدري - نجم برشلونة
+                    </h3>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">روابط سريعة</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-yellow-400 transition">الرئيسية</a></li>
+                        <li><a href="#about" class="hover:text-yellow-400 transition">نبذة عنه</a></li>
+                        <li><a href="#stats" class="hover:text-yellow-400 transition">الإحصائيات</a></li>
+                        <li><a href="#achievements" class="hover:text-yellow-400 transition">الإنجازات</a></li>
+                    </ul>
+                </div>
+
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 جميع الحقوق محفوظة | تطبيق اخبار برشلونة</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
